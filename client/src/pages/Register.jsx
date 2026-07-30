@@ -24,7 +24,7 @@ function Register() {
 
     try {
       const res = await axios.post(
-        "https://real-time-chat-application-kxaf.onrender.com/api/auth/register",
+        "http://localhost:5000/api/auth/register",
         formData
       );
 

@@ -1,5 +1,4 @@
 import express from "express";
-import mongoose from "mongoose";
 import dotenv from "dotenv";
 import cors from "cors";
 import http from "http";
@@ -17,7 +16,7 @@ connectDB();
 
 const app = express();
 
-// Express Middleware
+// Middleware
 app.use(cors());
 app.use(express.json());
 
@@ -32,10 +31,7 @@ const server = http.createServer(app);
 // Socket.IO
 const io = new Server(server, {
   cors: {
-    origin: [
-      "http://localhost:5173",
-      "https://real-time-chat-application-omega-seven.vercel.app",
-    ],
+    origin: "http://localhost:5173",
     methods: ["GET", "POST"],
     credentials: true,
   },
