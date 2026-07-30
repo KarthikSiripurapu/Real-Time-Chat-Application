@@ -1,4 +1,4 @@
-# QuickChat 💬
+# Real-Time Chat Application
 
 A real-time one-to-one chat application built using the MERN Stack and Socket.IO. Users can register, log in securely, view online users, and exchange messages instantly with chat history stored in MongoDB.
 
@@ -35,7 +35,7 @@ A real-time one-to-one chat application built using the MERN Stack and Socket.IO
 ## 📂 Project Structure
 
 ```
-QuickChat/
+Real-Time-Chat-Application/
 │── client/
 │── server/
 │── README.md
@@ -43,19 +43,19 @@ QuickChat/
 
 ## ⚙️ Installation
 
-### 1. Clone the repository
+### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/QuickChat.git
+git clone https://github.com/KarthikSiripurapu/Real-Time-Chat-Application.git
 ```
 
-### 2. Navigate to the project
+### Navigate to the project
 
 ```bash
-cd QuickChat
+cd Real-Time-Chat-Application
 ```
 
-### 3. Install dependencies
+### Install dependencies
 
 #### Backend
 
@@ -71,7 +71,7 @@ cd ../client
 npm install
 ```
 
-### 4. Create a `.env` file inside the `server` folder
+### Create a `.env` file inside the `server` folder
 
 ```env
 PORT=5000
@@ -79,14 +79,14 @@ MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_secret_key
 ```
 
-### 5. Start the backend
+### Start the backend
 
 ```bash
 cd server
 npm start
 ```
 
-### 6. Start the frontend
+### Start the frontend
 
 ```bash
 cd client
@@ -96,16 +96,18 @@ npm run dev
 The application will run at:
 
 Frontend:
+
 ```
 http://localhost:5173
 ```
 
 Backend:
+
 ```
 http://localhost:5000
 ```
 
-## 📸 Features Preview
+## 📸 Features
 
 - Secure User Authentication
 - Real-Time Messaging
@@ -114,7 +116,7 @@ http://localhost:5000
 - User Search
 - Last Message Preview
 
-## 📖 Future Improvements
+## 🔮 Future Improvements
 
 - Group Chat
 - File Sharing
@@ -122,14 +124,10 @@ http://localhost:5000
 - Read Receipts
 - Typing Indicator
 - User Profile Pictures
-- Message Notifications
+- Push Notifications
 
 ## 👨‍💻 Author
 
 **Karthik Siripurapu**
 
 GitHub: https://github.com/KarthikSiripurapu
-
----
-
-⭐ If you found this project useful, consider giving it a star.
