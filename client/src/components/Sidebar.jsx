@@ -19,7 +19,7 @@ function Sidebar({ setSelectedUser }) {
             try {
 
                 const res = await axios.get(
-                    "http://localhost:5000/api/users"
+                    "https://real-time-chat-application-kxaf.onrender.com/api/users"
                 );
 
                 const filteredUsers = res.data.filter(

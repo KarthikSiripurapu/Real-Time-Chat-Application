@@ -70,7 +70,7 @@ function ChatWindow({ selectedUser }) {
         try {
 
             const res = await axios.post(
-                "http://localhost:5000/api/messages",
+                "https://real-time-chat-application-kxaf.onrender.com/api/messages",
                 {
                     sender: currentUser._id,
                     receiver: selectedUser._id,
